@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>忘年会2026</title>
+<rect x="1" y="1" width="62" height="62" rx="13" fill="#121016"/>
+<g transform="translate(9.6 -0.5) scale(.72)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M39 23h9c5 0 8 3 8 8v10c0 5-3 8-8 8h-9" fill="none" stroke="#ffb338" stroke-width="4.5"/>
+<path d="M12 21h29l-2 30q-.3 4-4.5 4h-16q-4 0-4.5-4Z" fill="#533016" stroke="#ffb338" stroke-width="4"/>
+<path d="M22 32v15m10-15v15" fill="none" stroke="#ffd36a" stroke-width="3.5"/>
+<path d="M12 24q-6-1-6-7 0-5 6-6 1-6 7-6 4-3 9 1 5-4 10 1 6 0 7 6 4 2 3 6-1 5-7 5h-5v5q0 3-3 3t-3-3v-5Z" fill="#fff0bd" stroke="#fff0bd" stroke-width="1.5"/>
+</g>
+<g fill="#ffd36a" fill-rule="evenodd" transform="translate(5 44)"><path transform="translate(0 0)" d="M0 4Q0 0 4 0H8Q12 0 12 4V6Q12 8 9 10L4 13H12V16H0V13Q0 11 3 9L8 6Q9 5 9 4Q9 3 7 3H5Q3 3 3 5H0Z"/><path transform="translate(14 0)" d="M4 0H8Q12 0 12 4V12Q12 16 8 16H4Q0 16 0 12V4Q0 0 4 0ZM5 3Q3 3 3 5V11Q3 13 5 13H7Q9 13 9 11V5Q9 3 7 3Z"/><path transform="translate(28 0)" d="M0 4Q0 0 4 0H8Q12 0 12 4V6Q12 8 9 10L4 13H12V16H0V13Q0 11 3 9L8 6Q9 5 9 4Q9 3 7 3H5Q3 3 3 5H0Z"/><path transform="translate(42 0)" d="M4 0H11V3H5Q3 3 3 6H8Q12 6 12 10V12Q12 16 8 16H4Q0 16 0 12V5Q0 0 4 0ZM3 9V12Q3 13 5 13H7Q9 13 9 11Q9 9 7 9Z"/></g>
+</svg>
